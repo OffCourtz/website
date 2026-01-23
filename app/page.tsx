@@ -10,9 +10,9 @@ import { PricingSection } from "@/components/pricing-section"
 import { AboutSection } from "@/components/about-section"
 import { FaqSection } from "@/components/faq-section"
 import { CommunitySection } from "@/components/community-section"
-import { LaunchCountdownSection } from "@/components/launch-countdown-section"
 import { CtaSection } from "@/components/cta-section"
 import { Footer } from "@/components/footer"
+import { LaunchCountdownSection } from "@/components/launch-countdown-section"
 
 export default function Home() {
   return (
@@ -29,7 +29,6 @@ export default function Home() {
       <AboutSection />
       <FaqSection />
       <CommunitySection />
-      <LaunchCountdownSection />
       <CtaSection />
       <Footer />
     </main>

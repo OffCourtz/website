@@ -7,7 +7,7 @@ const faqs = [
   {
     question: "How accurate is the AI analysis really?",
     answer:
-      "Very accurate. Our AI was trained on thousands of tennis swings from beginners to pros, analyzing 15+ technique parameters per shot. It catches subtle issues that even experienced coaches might miss in real-time. The frame-by-frame analysis means nothing escapes detection—grip angle, hip rotation, follow-through, contact point, and more.",
+      "Very accurate. Our AI was trained on thousands of tennis swings from beginners to pros, analyzing 20+ technique parameters per shot. It catches subtle issues that even experienced coaches might miss in real-time. The frame-by-frame analysis means nothing escapes detection—grip angle, hip rotation, follow-through, contact point, and more.",
   },
   {
     question: "What shots can I analyze?",
@@ -22,12 +22,12 @@ const faqs = [
   {
     question: "How is this different from other tennis apps?",
     answer:
-      "Most apps drown you in stats that mean nothing or focus on fitness over technique. OffCourtz is technique-first: real AI video analysis, 15+ scored parameters, and 900+ exercises matched to YOUR specific weaknesses. Plus, everything runs on-device—no uploads, instant results, works offline.",
+      "Most apps drown you in stats that mean nothing or focus on fitness over technique. OffCourtz is technique-first: real AI video analysis, 20+ scored parameters, and 900+ exercises matched to YOUR specific weaknesses. Plus, everything runs on-device—no uploads, instant results, works offline.",
   },
   {
-    question: "When does the app launch?",
+    question: "Where is the app available?",
     answer:
-      "We're launching in the Netherlands in 2 weeks! After a 3-month Netherlands-exclusive period, we'll expand to the US, then globally. Join the waitlist to be first in line and get early access.",
+      "OffCourtz is now live and available on both the App Store and Google Play Store! Download it today and start improving your tennis technique with AI-powered coaching.",
   },
   {
     question: "Why €9.99/month? How can you offer this so cheap?",

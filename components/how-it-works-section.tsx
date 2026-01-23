@@ -9,24 +9,24 @@ const steps = [
     title: "Record Any Shot",
     description:
       "Serve, forehand, backhand (one or two-handed), volleys, overhead smash—you name it. Just prop your phone and swing. No fancy equipment needed.",
-    tip: "Works with 8+ different shot types",
+    tip: "Works with 7 different shot types",
     color: "bg-tennis-yellow",
     textColor: "text-charcoal",
   },
   {
     icon: Brain,
-    title: "AI Scores 15+ Parameters",
+    title: "AI Scores 20+ Parameters",
     description:
-      "Our AI analyzes your video frame-by-frame, scoring 15+ technique parameters. Grip, rotation, follow-through, contact point—everything that matters.",
-    tip: "Processing happens on your device. Instant results.",
+      "Our AI analyzes your video frame-by-frame, scoring 20+ technique parameters. Grip, rotation, follow-through, contact point—everything that matters.",
+    tip: "Secure cloud processing. Fast results.",
     color: "bg-court-green",
     textColor: "text-white",
   },
   {
     icon: Lightbulb,
-    title: "Get Your Focus Point",
+    title: "Get Your Focus Points",
     description:
-      "No information overload. We identify the ONE adjustment that'll make the biggest impact and give you specific drills from our 900+ exercise library.",
+      "No information overload. We identify the best parts of your technique and give you your TOP 3 recommended points of attention that will make the biggest impact on your game. We help you improve with specific drills from our 900+ exercise library.",
     tip: "Exercises matched to your exact weaknesses",
     color: "bg-sky-blue",
     textColor: "text-white",

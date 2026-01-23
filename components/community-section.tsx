@@ -100,8 +100,8 @@ export function CommunitySection() {
             </div>
             <h3 className="text-lg sm:text-2xl md:text-3xl font-heading font-bold mb-2 sm:mb-4">Live Training Mode</h3>
             <p className="text-white/80 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
-              Real-time AI feedback as you play. No more recording and reviewing—get instant cues mid-rally. Join the
-              waitlist to be first.
+              Real-time AI feedback as you play. No more recording and reviewing—get instant cues mid-rally. Download the
+              app to stay updated.
             </p>
           </div>
         </div>

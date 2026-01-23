@@ -23,6 +23,13 @@ const exercises = [
   { name: "Slice Backhand Control", category: "Backhand", level: "Advanced", duration: "10 min" },
 ]
 
+const scrollToWaitlist = () => {
+  const waitlistSection = document.getElementById("waitlist")
+  if (waitlistSection) {
+    waitlistSection.scrollIntoView({ behavior: "smooth" })
+  }
+}
+
 export function ExerciseLibrarySection() {
   const [activeCategory, setActiveCategory] = useState(0)
   const sectionRef = useRef<HTMLElement>(null)
@@ -45,16 +52,16 @@ export function ExerciseLibrarySection() {
     return () => observer.disconnect()
   }, [])
 
-  const scrollToWaitlist = () => {
-    const waitlistSection = document.getElementById("waitlist")
-    if (waitlistSection) {
-      waitlistSection.scrollIntoView({ behavior: "smooth" })
+  const scrollToDownload = () => {
+    const downloadSection = document.getElementById("download")
+    if (downloadSection) {
+      downloadSection.scrollIntoView({ behavior: "smooth" })
     }
   }
 
   const handleCategoryClick = (index: number) => {
     setActiveCategory(index)
-    scrollToWaitlist()
+    scrollToDownload()
   }
 
   return (
@@ -118,7 +125,7 @@ export function ExerciseLibrarySection() {
                   key={index}
                   className="bg-card rounded-xl sm:rounded-2xl p-4 sm:p-5 shadow-lg border border-border/50 hover-lift group cursor-pointer"
                   style={{ animationDelay: `${index * 100}ms` }}
-                  onClick={scrollToWaitlist}
+                  onClick={scrollToDownload}
                 >
                   <div className="flex items-center gap-4">
                     {/* Thumbnail placeholder */}
@@ -149,7 +156,7 @@ export function ExerciseLibrarySection() {
               <Button
                 variant="outline"
                 className="rounded-full gap-2 border-court-green text-court-green hover:bg-court-green hover:text-white bg-transparent"
-                onClick={scrollToWaitlist}
+                onClick={scrollToDownload}
               >
                 <Dumbbell className="w-4 h-4" />
                 Explore All 900+ Exercises

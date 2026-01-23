@@ -68,7 +68,7 @@ export function Navbar() {
             <div className="w-12 h-12 rounded-2xl bg-court-green flex items-center justify-center transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
               <span className="text-white font-bold text-xl font-heading">O</span>
             </div>
-            <div className="absolute -top-1 -right-1 w-4 h-4 bg-tennis-yellow rounded-full animate-bounce-slow" />
+            <div className="absolute -top-1 -right-1 w-4 h-4 bg-tennis-yellow rounded-xl animate-bounce-slow" />
           </div>
           <div className="flex flex-col">
             <span className="font-heading font-bold text-xl text-charcoal leading-none">OffCourtz</span>
@@ -93,7 +93,7 @@ export function Navbar() {
         <div className="hidden md:flex items-center gap-3">
           {isMobile ? (
             <Button
-              className="bg-court-green hover:bg-court-green/90 text-white gap-2 rounded-full px-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+              className="bg-court-green hover:bg-court-green/90 text-white gap-2 rounded-xl px-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
               onClick={handleMobileDownload}
             >
               <Download className="w-4 h-4" />
@@ -103,7 +103,7 @@ export function Navbar() {
             <Dialog>
               <DialogTrigger asChild>
                 <Button
-                  className="bg-court-green hover:bg-court-green/90 text-white gap-2 rounded-full px-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+                  className="bg-court-green hover:bg-court-green/90 text-white gap-2 rounded-xl px-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
                 >
                   <Download className="w-4 h-4" />
                   Download App
@@ -131,7 +131,7 @@ export function Navbar() {
                   </div>
                   <div className="flex flex-col sm:flex-row gap-3 w-full">
                     <Button
-                      className="flex-1 bg-charcoal hover:bg-charcoal/90 text-white gap-2 rounded-full"
+                      className="flex-1 bg-charcoal hover:bg-charcoal/90 text-white gap-2 rounded-xl"
                       asChild
                     >
                       <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
@@ -142,7 +142,7 @@ export function Navbar() {
                       </a>
                     </Button>
                     <Button
-                      className="flex-1 bg-court-green hover:bg-court-green/90 text-white gap-2 rounded-full"
+                      className="flex-1 bg-court-green hover:bg-court-green/90 text-white gap-2 rounded-xl"
                       asChild
                     >
                       <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">
@@ -186,7 +186,7 @@ export function Navbar() {
             </Link>
           ))}
           <Button 
-            className="bg-court-green hover:bg-court-green/90 text-white w-full mt-2 rounded-full gap-2" 
+            className="bg-court-green hover:bg-court-green/90 text-white w-full mt-2 rounded-xl gap-2" 
             onClick={() => {
               setIsOpen(false)
               handleMobileDownload()

@@ -1,41 +1,21 @@
 "use client"
 
-import type React from "react"
-
 import { useEffect, useState } from "react"
 import { Button } from "@/components/ui/button"
-import { Zap, Star, ArrowDown, Clock, MapPin, Mail } from "lucide-react"
-import { Input } from "@/components/ui/input"
+import { Zap, Star, ArrowDown, Download, Smartphone } from "lucide-react"
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/ui/dialog"
+
+const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.offcourtz&pcampaignid=web_share"
+const APP_STORE_URL = "https://apps.apple.com/gb/app/offcourtz/id6456525563"
 
 export function HeroSection() {
-  const [email, setEmail] = useState("")
-  const [isSubmitted, setIsSubmitted] = useState(false)
-
-  const [timeLeft, setTimeLeft] = useState({
-    days: 14,
-    hours: 0,
-    minutes: 0,
-    seconds: 0,
-  })
-
-  useEffect(() => {
-    const launchDate = new Date()
-    launchDate.setDate(launchDate.getDate() + 14)
-
-    const timer = setInterval(() => {
-      const now = new Date().getTime()
-      const distance = launchDate.getTime() - now
-
-      setTimeLeft({
-        days: Math.floor(distance / (1000 * 60 * 60 * 24)),
-        hours: Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)),
-        minutes: Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)),
-        seconds: Math.floor((distance % (1000 * 60)) / 1000),
-      })
-    }, 1000)
-
-    return () => clearInterval(timer)
-  }, [])
+  const [isMobile, setIsMobile] = useState(false)
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -55,11 +35,23 @@ export function HeroSection() {
     return () => observer.disconnect()
   }, [])
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
-    if (email) {
-      setIsSubmitted(true)
-      setEmail("")
+  useEffect(() => {
+    const checkMobile = () => {
+      const userAgent = navigator.userAgent || navigator.vendor
+      const isIOS = /iPad|iPhone|iPod/.test(userAgent)
+      const isAndroid = /android/i.test(userAgent)
+      setIsMobile(isIOS || isAndroid)
+    }
+    checkMobile()
+  }, [])
+
+  const handleMobileDownload = () => {
+    const userAgent = navigator.userAgent || navigator.vendor
+    const isIOS = /iPad|iPhone|iPod/.test(userAgent)
+    if (isIOS) {
+      window.location.href = APP_STORE_URL
+    } else {
+      window.location.href = PLAY_STORE_URL
     }
   }
 
@@ -80,17 +72,13 @@ export function HeroSection() {
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-20 items-center">
           <div className="space-y-6 sm:space-y-8 text-center lg:text-left lg:pr-8 md:ml-4 lg:ml-12">
             <div className="flex flex-wrap items-center gap-2 justify-center lg:justify-start animate-slide-up">
-              <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-tennis-yellow/20 border border-tennis-yellow/30 text-charcoal text-xs sm:text-sm font-medium">
-                <Clock className="w-3 h-3 sm:w-4 sm:h-4 text-court-green" />
-                <span>Launching in 2 Weeks</span>
+              <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-court-green/20 border border-court-green/30 text-charcoal text-xs sm:text-sm font-medium">
+                <Zap className="w-3 h-3 sm:w-4 sm:h-4 text-court-green" />
+                <span>Now Available</span>
                 <span className="flex h-2 w-2 relative">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-court-green opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-court-green"></span>
                 </span>
-              </div>
-              <div className="inline-flex items-center gap-2 px-3 py-2 rounded-full bg-clay-orange/10 border border-clay-orange/30 text-charcoal text-xs sm:text-sm font-medium">
-                <MapPin className="w-3 h-3 sm:w-4 sm:h-4 text-clay-orange" />
-                <span>Netherlands First</span>
               </div>
             </div>
 
@@ -118,63 +106,51 @@ export function HeroSection() {
               </p>
             </div>
 
+            {/* Download buttons */}
             <div className="animate-slide-up delay-300">
-              {!isSubmitted ? (
-                <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto lg:mx-0">
-                  <div className="relative flex-1">
-                    <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
-                    <Input
-                      type="email"
-                      placeholder="Enter your email"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      className="pl-12 h-14 sm:h-16 rounded-xl sm:rounded-2xl border-2 border-border focus:border-court-green text-base"
-                      required
-                    />
-                  </div>
+              {isMobile ? (
+                <div className="max-w-md mx-auto lg:mx-0">
                   <Button
-                    type="submit"
                     size="lg"
-                    className="bg-court-green hover:bg-court-green/90 text-white h-14 sm:h-16 px-6 sm:px-8 rounded-xl sm:rounded-2xl shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 whitespace-nowrap"
+                    className="bg-court-green hover:bg-court-green/90 text-white h-14 sm:h-16 px-8 sm:px-10 rounded-xl sm:rounded-2xl shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 font-semibold gap-2 w-full sm:w-auto"
+                    onClick={handleMobileDownload}
                   >
-                    Join Waitlist
+                    <Download className="w-5 h-5" />
+                    Download App
                   </Button>
-                </form>
+                </div>
               ) : (
-                <div className="bg-court-green/10 border border-court-green/30 rounded-2xl p-4 max-w-md mx-auto lg:mx-0">
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-full bg-court-green flex items-center justify-center">
-                      <Zap className="w-5 h-5 text-white" />
-                    </div>
-                    <div>
-                      <p className="font-semibold text-charcoal">You're on the list!</p>
-                      <p className="text-sm text-muted-foreground">We'll notify you when we launch.</p>
-                    </div>
-                  </div>
+                <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto lg:mx-0">
+                  <Button
+                    className="flex-1 bg-charcoal hover:bg-charcoal/90 text-white gap-2 h-14 sm:h-16 rounded-xl sm:rounded-2xl font-semibold shadow-lg hover:shadow-xl transition-all"
+                    asChild
+                  >
+                    <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+                      <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                      </svg>
+                      App Store
+                    </a>
+                  </Button>
+                  <Button
+                    className="flex-1 bg-court-green hover:bg-court-green/90 text-white gap-2 h-14 sm:h-16 rounded-xl sm:rounded-2xl font-semibold shadow-lg hover:shadow-xl transition-all"
+                    asChild
+                  >
+                    <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">
+                      <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
+                      </svg>
+                      Play Store
+                    </a>
+                  </Button>
                 </div>
               )}
               <p className="text-sm text-muted-foreground mt-3 text-center lg:text-left">
-                Be first to know. No spam, just launch updates.
+                7-day free trial. Cancel anytime.
               </p>
             </div>
 
-            <div className="grid grid-cols-4 gap-2 sm:gap-4 max-w-sm mx-auto lg:mx-0 animate-slide-up delay-400">
-              {[
-                { value: timeLeft.days, label: "Days" },
-                { value: timeLeft.hours, label: "Hours" },
-                { value: timeLeft.minutes, label: "Mins" },
-                { value: timeLeft.seconds, label: "Secs" },
-              ].map((item, index) => (
-                <div key={index} className="bg-charcoal rounded-xl sm:rounded-2xl p-3 sm:p-4 text-center">
-                  <div className="text-2xl sm:text-3xl font-bold text-tennis-yellow font-heading">
-                    {String(item.value).padStart(2, "0")}
-                  </div>
-                  <div className="text-xs text-white/60">{item.label}</div>
-                </div>
-              ))}
-            </div>
-
-            <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 pt-4 animate-slide-up delay-500 justify-center lg:justify-start">
+            <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 pt-4 animate-slide-up delay-400 justify-center lg:justify-start">
               <div className="flex -space-x-3">
                 {[1, 2, 3, 4, 5].map((i) => (
                   <div
@@ -191,7 +167,7 @@ export function HeroSection() {
                     <Star key={i} className="w-3 h-3 sm:w-4 sm:h-4 fill-tennis-yellow text-tennis-yellow" />
                   ))}
                 </div>
-                <span className="text-xs sm:text-sm text-muted-foreground">2,847 players already on the waitlist</span>
+                <span className="text-xs sm:text-sm text-muted-foreground">Loved by tennis players worldwide</span>
               </div>
             </div>
           </div>
@@ -239,7 +215,7 @@ export function HeroSection() {
                   </div>
                   <div>
                     <div className="text-[10px] sm:text-xs text-muted-foreground">Parameters</div>
-                    <div className="font-bold text-charcoal text-sm sm:text-base">15+ Scored</div>
+                    <div className="font-bold text-charcoal text-sm sm:text-base">20+ Scored</div>
                   </div>
                 </div>
               </div>

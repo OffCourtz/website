@@ -6,17 +6,17 @@ import { Smartphone, Video, Target, Globe, Brain, Sparkles } from "lucide-react"
 const features = [
   {
     icon: Brain,
-    title: "15+ Parameters. Every Shot.",
+    title: "20+ Parameters. Every Shot.",
     description:
-      "Our AI doesn't just watch—it measures. Grip angle, hip rotation, follow-through, contact point... 15+ technique parameters scored on every video you upload. Know exactly what to fix.",
+      "Our AI doesn't just watch—it measures. Grip angle, hip rotation, follow-through, contact point... 20+ technique parameters scored on every video you upload. Know exactly what to fix.",
     color: "bg-court-green",
     accent: "text-court-green",
   },
   {
     icon: Smartphone,
-    title: "On-Device AI. Total Privacy.",
+    title: "Fast AI. Secure Processing.",
     description:
-      "Everything runs on your phone. No cloud uploads, no buffering, no data harvesting. Your swing videos stay yours. Works perfectly offline too.",
+      "Upload your video and get instant AI analysis. Your data is processed securely and we never share your videos with third parties. Privacy-first approach.",
     color: "bg-sky-blue",
     accent: "text-sky-blue",
   },
@@ -39,9 +39,9 @@ const features = [
   },
   {
     icon: Globe,
-    title: "Your Language. Your Way.",
+    title: "Available Worldwide.",
     description:
-      "English, Dutch, Spanish, German, French, Portuguese, Hindi, and more. Learn tennis technique without translation. Your AI coach speaks your language.",
+      "Download OffCourtz from the App Store or Google Play. Whether you're in Europe, the US, or anywhere else—get pro-level tennis coaching right on your phone.",
     color: "bg-court-green",
     accent: "text-court-green",
   },
@@ -134,9 +134,9 @@ export function FeaturesSection() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 text-center">
               {[
                 { value: "€9.99", label: "Per Month" },
-                { value: "15+", label: "Parameters Analyzed" },
+                { value: "20+", label: "Parameters Analyzed" },
                 { value: "900+", label: "Exercises" },
-                { value: "10+", label: "Languages" },
+                { value: "7", label: "Shot Types" },
               ].map((stat, index) => (
                 <div key={index} className="group">
                   <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-tennis-yellow mb-1 sm:mb-2 group-hover:scale-110 transition-transform">

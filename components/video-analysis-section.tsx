@@ -6,7 +6,7 @@ import { Brain, Target, Upload, Play, ChevronRight } from "lucide-react"
 const shotTypes = [
   { name: "Serve", icon: "🎾" },
   { name: "Forehand", icon: "💪" },
-  { name: "Backhand (1H)", icon: "🏸" },
+  { name: "Backhand (1H)", icon: "🎾" },
   { name: "Backhand (2H)", icon: "✌️" },
   { name: "Forehand Volley", icon: "⚡" },
   { name: "Backhand Volley", icon: "🔥" },
@@ -15,7 +15,7 @@ const shotTypes = [
 ]
 
 const parameters = [
-  { name: "Grip Position", score: 85 },
+  { name: "Loose Wrist", score: 85 },
   { name: "Racquet Path", score: 72 },
   { name: "Hip Rotation", score: 91 },
   { name: "Shoulder Turn", score: 78 },
@@ -64,7 +64,7 @@ export function VideoAnalysisSection() {
             <span className="gradient-text">Improve.</span>
           </h2>
           <p className="text-base sm:text-xl text-muted-foreground text-pretty px-4 sm:px-0">
-            Upload any shot and get instant AI analysis with scores on 15+ technique parameters. See exactly where to
+            Upload any shot and get instant AI analysis with scores on 20+ parameters. See exactly where to
             improve and track your progress over time.
           </p>
         </div>
@@ -97,7 +97,7 @@ export function VideoAnalysisSection() {
             <div className="space-y-4">
               {[
                 { icon: Upload, title: "Record or Upload", desc: "Capture your shot from any angle" },
-                { icon: Brain, title: "AI Analyzes Frame-by-Frame", desc: "15+ parameters scored instantly" },
+                { icon: Brain, title: "AI Analyzes Frame-by-Frame", desc: "20+ parameters scored instantly" },
                 {
                   icon: Target,
                   title: "Get Your Improvement Plan",
@@ -155,14 +155,14 @@ export function VideoAnalysisSection() {
                     <div className="flex items-center justify-between mb-1.5">
                       <span className="text-xs text-muted-foreground">{param.name}</span>
                       <span
-                        className={`text-xs font-bold ${param.score >= 80 ? "text-court-green" : param.score >= 60 ? "text-tennis-yellow" : "text-clay-orange"}`}
+                        className={`text-xs font-bold ${param.score >= 80 ? "text-court-green" : param.score >= 60 ? "text-clay-orange dark:text-tennis-yellow" : "text-clay-orange"}`}
                       >
                         {param.score}%
                       </span>
                     </div>
                     <div className="h-1.5 bg-muted rounded-full overflow-hidden">
                       <div
-                        className={`h-full rounded-full transition-all duration-500 ${param.score >= 80 ? "bg-court-green" : param.score >= 60 ? "bg-tennis-yellow" : "bg-clay-orange"}`}
+                        className={`h-full rounded-full transition-all duration-500 ${param.score >= 80 ? "bg-court-green" : param.score >= 60 ? "bg-clay-orange dark:bg-tennis-yellow" : "bg-clay-orange"}`}
                         style={{ width: `${param.score}%` }}
                       />
                     </div>
@@ -177,7 +177,7 @@ export function VideoAnalysisSection() {
                   <div>
                     <p className="text-sm font-medium text-charcoal">Focus on: Weight Transfer</p>
                     <p className="text-xs text-muted-foreground mt-1">
-                      Your score of 65% indicates room for improvement. We've matched 12 drills to help.
+                      Your score of 65% indicates room for improvement. We've matched 5 focus points customized to help you improve.
                     </p>
                   </div>
                 </div>

@@ -40,7 +40,7 @@ export function ComparisonSection() {
     {
       feature: "Video analysis",
       traditional: "Sometimes",
-      offcourtz: "Every shot, 15+ parameters",
+      offcourtz: "Every shot, 20+ parameters",
       winner: "offcourtz",
     },
     {
@@ -157,7 +157,7 @@ export function ComparisonSection() {
           {[
             { icon: Wallet, value: "€9.99", label: "Per month", sublabel: "Cancel anytime" },
             { icon: Clock, value: "24/7", label: "Availability", sublabel: "Always ready" },
-            { icon: TrendingUp, value: "15+", label: "Parameters", sublabel: "Per analysis" },
+            { icon: TrendingUp, value: "20+", label: "Parameters", sublabel: "Per analysis" },
             { icon: Users, value: "900+", label: "Exercises", sublabel: "With animations" },
           ].map((stat, index) => (
             <div

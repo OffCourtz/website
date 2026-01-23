@@ -49,7 +49,7 @@ export function AboutSection() {
                   icon: Target,
                   title: "Our Vision",
                   description:
-                    "To become the world's leading AI coaching platform—starting with tennis, expanding to padel and golf.",
+                    "To become the world's leading AI tennis coaching platform—making professional-level instruction accessible to every player, everywhere.",
                   color: "bg-court-green",
                 },
                 {
@@ -110,8 +110,8 @@ export function AboutSection() {
                     <Globe className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
                   </div>
                   <div>
-                    <div className="text-xl sm:text-2xl font-bold text-charcoal">10+</div>
-                    <div className="text-[10px] sm:text-xs text-muted-foreground">Languages</div>
+                    <div className="text-xl sm:text-2xl font-bold text-charcoal">Global</div>
+                    <div className="text-[10px] sm:text-xs text-muted-foreground">Availability</div>
                   </div>
                 </div>
               </div>

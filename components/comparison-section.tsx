@@ -56,9 +56,9 @@ export function ComparisonSection() {
       winner: "offcourtz",
     },
     {
-      feature: "Multilingual",
-      traditional: "Usually 1 language",
-      offcourtz: "10+ languages",
+      feature: "Consistency",
+      traditional: "Varies by session",
+      offcourtz: "Same high quality every time",
       winner: "offcourtz",
     },
   ]
@@ -98,7 +98,7 @@ export function ComparisonSection() {
                 "Limited to scheduled sessions",
                 "No video analysis between lessons",
                 "Expensive for regular practice",
-                "One language only",
+                "Feedback varies by coach",
                 "No progress metrics",
               ].map((item, index) => (
                 <li key={index} className="flex items-start gap-3">
@@ -134,7 +134,7 @@ export function ComparisonSection() {
                 "Available 24/7, unlimited practice",
                 "AI analysis on every single shot",
                 "900+ exercises with animations",
-                "10+ languages supported",
+                "Consistent expert-level feedback",
                 "Automatic progress tracking",
               ].map((item, index) => (
                 <li key={index} className="flex items-start gap-3">

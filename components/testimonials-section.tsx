@@ -7,20 +7,20 @@ import { Button } from "@/components/ui/button"
 const testimonials = [
   {
     name: "Thomas van der Berg",
-    role: "Beta Tester, Complete Beginner",
+    role: "Complete Beginner",
     location: "Amsterdam, Netherlands",
-    timeline: "3 weeks of testing",
+    timeline: "3 weeks using app",
     content:
-      "I signed up for beta testing with zero tennis experience. The AI broke down my forehand into steps I could actually understand. After 3 weeks, I'm hitting shots I never thought possible. Can't wait for the full launch!",
+      "I started with zero tennis experience. The AI broke down my forehand into steps I could actually understand. After 3 weeks, I'm hitting shots I never thought possible. This app is incredible!",
     rating: 5,
     avatar: "/dutch-man-tennis-player-portrait.jpg",
     highlight: "From zero to consistent rallies",
   },
   {
     name: "Lisa de Jong",
-    role: "Beta Tester, Returning Player",
+    role: "Returning Player",
     location: "Rotterdam, Netherlands",
-    timeline: "4 weeks of testing",
+    timeline: "4 weeks using app",
     content:
       "Picked up tennis again after 10 years. The 15 parameters thing sounded like marketing until I saw my serve analysis—it caught things I never noticed. The matched exercises actually fixed my issues.",
     rating: 5,
@@ -29,9 +29,9 @@ const testimonials = [
   },
   {
     name: "Mark Jansen",
-    role: "Beta Tester, Club Player",
+    role: "Club Player",
     location: "Utrecht, Netherlands",
-    timeline: "6 weeks of testing",
+    timeline: "6 weeks using app",
     content:
       "Was skeptical about AI coaching—thought it was just a gimmick. But the frame-by-frame analysis is legit. My backhand score went from 62 to 84 in six weeks. That's real progress I can measure.",
     rating: 5,
@@ -40,11 +40,11 @@ const testimonials = [
   },
   {
     name: "Emma Bakker",
-    role: "Beta Tester, Tennis Mom",
+    role: "Tennis Mom",
     location: "The Hague, Netherlands",
-    timeline: "5 weeks of testing",
+    timeline: "5 weeks using app",
     content:
-      "Between work and kids, I get maybe 30 minutes to practice. €9.99 for unlimited AI coaching? No brainer. Dutch language support is perfect. Finally improving without expensive lessons!",
+      "Between work and kids, I get maybe 30 minutes to practice. €9.99 for unlimited AI coaching? No brainer. The app is so easy to use. Finally improving without expensive lessons!",
     rating: 5,
     avatar: "/woman-tennis-player-smiling-portrait.jpg",
     highlight: "Pro coaching on a mom's schedule",
@@ -89,7 +89,7 @@ export function TestimonialsSection() {
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-12 md:mb-16 reveal">
           <span className="inline-block px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-clay-orange/10 text-clay-orange text-xs sm:text-sm font-medium mb-3 sm:mb-4">
-            Beta Tester Stories
+            User Stories
           </span>
           <h2 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-charcoal mb-3 sm:mb-4 md:mb-6 text-balance">
             Early Players Are
@@ -98,7 +98,7 @@ export function TestimonialsSection() {
             <span className="gradient-text">Already Improving</span>
           </h2>
           <p className="text-sm sm:text-base md:text-lg lg:text-xl text-muted-foreground px-2 sm:px-4 md:px-0">
-            Real feedback from our Netherlands beta testers. These are actual results.
+            Real feedback from our beta testers. These are actual results.
           </p>
         </div>
 
@@ -111,7 +111,7 @@ export function TestimonialsSection() {
             {/* Beta badge */}
             <div className="absolute top-3 sm:top-6 md:top-8 left-3 sm:left-6 md:left-8 bg-court-green/10 text-court-green text-[10px] sm:text-xs font-medium px-2 sm:px-3 py-0.5 sm:py-1 rounded-full flex items-center gap-1">
               <Clock className="w-2.5 h-2.5 sm:w-3 sm:h-3 md:w-4 md:h-4" />
-              Beta Tester
+              Verified User
             </div>
 
             {/* Content */}
@@ -235,7 +235,7 @@ export function TestimonialsSection() {
           <div className="bg-muted/50 rounded-xl sm:rounded-2xl p-4 sm:p-6 md:p-8 text-center border border-dashed border-border">
             <p className="text-xs sm:text-sm text-muted-foreground mb-1 sm:mb-2">Video Testimonials Coming Soon</p>
             <p className="text-[10px] sm:text-xs text-muted-foreground/70">
-              Follow us on Instagram for video success stories after launch
+              Follow us on Instagram for video success stories
             </p>
           </div>
         </div>

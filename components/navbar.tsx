@@ -11,20 +11,23 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog"
-
-const navLinks = [
-  { href: "#features", label: "Features" },
-  { href: "#how-it-works", label: "How It Works" },
-  { href: "#pricing", label: "Pricing" },
-  { href: "#about", label: "About" },
-  { href: "#faq", label: "FAQ" },
-]
+import { LanguageSwitcher } from "@/components/language-switcher"
+import { useI18n } from "@/lib/i18n"
 
 const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.offcourtz&pcampaignid=web_share"
 const APP_STORE_URL = "https://apps.apple.com/gb/app/offcourtz/id6456525563"
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
+  const { t } = useI18n()
+  
+  const navLinks = [
+    { href: "#features", label: t("nav.features") },
+    { href: "#how-it-works", label: t("nav.howItWorks") },
+    { href: "#pricing", label: t("nav.pricing") },
+    { href: "#about", label: t("nav.about") },
+    { href: "#faq", label: t("nav.faq") },
+  ]
   const [scrolled, setScrolled] = useState(false)
   const [isMobile, setIsMobile] = useState(false)
 
@@ -63,17 +66,12 @@ export function Navbar() {
       }`}
     >
       <nav className="container mx-auto px-4 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative">
-            <div className="w-12 h-12 rounded-2xl bg-court-green flex items-center justify-center transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
-              <span className="text-white font-bold text-xl font-heading">O</span>
-            </div>
-            <div className="absolute -top-1 -right-1 w-4 h-4 bg-tennis-yellow rounded-xl animate-bounce-slow" />
-          </div>
-          <div className="flex flex-col">
-            <span className="font-heading font-bold text-xl text-charcoal leading-none">OffCourtz</span>
-            <span className="text-xs text-muted-foreground">AI Tennis Coach</span>
-          </div>
+        <Link href="/" className="flex items-center group">
+          <img 
+            src="/images/logo-light-mode.png"
+            alt="OffCourtz Logo"
+            className="w-10 h-10 sm:w-12 sm:h-12 object-contain transform group-hover:scale-110 transition-all duration-300"
+          />
         </Link>
 
         {/* Desktop Navigation */}
@@ -90,39 +88,42 @@ export function Navbar() {
           ))}
         </div>
 
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden md:flex items-center gap-2">
+          <LanguageSwitcher />
           {isMobile ? (
             <Button
-              className="bg-court-green hover:bg-court-green/90 text-white gap-2 rounded-xl px-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+              size="sm"
+              className="bg-court-green hover:bg-court-green/90 text-white gap-2 rounded-xl px-4 py-2 h-9 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
               onClick={handleMobileDownload}
             >
               <Download className="w-4 h-4" />
-              Download App
+              {t("nav.downloadApp")}
             </Button>
           ) : (
             <Dialog>
               <DialogTrigger asChild>
                 <Button
-                  className="bg-court-green hover:bg-court-green/90 text-white gap-2 rounded-xl px-6 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+                  size="sm"
+                  className="bg-court-green hover:bg-court-green/90 text-white gap-2 rounded-xl px-4 py-2 h-9 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
                 >
                   <Download className="w-4 h-4" />
-                  Download App
+                  {t("nav.downloadApp")}
                 </Button>
               </DialogTrigger>
               <DialogContent className="sm:max-w-md">
                 <DialogHeader>
-                  <DialogTitle className="text-center text-2xl font-heading">Download OffCourtz</DialogTitle>
+                  <DialogTitle className="text-center text-2xl font-heading">{t("download.title")}</DialogTitle>
                 </DialogHeader>
                 <div className="flex flex-col items-center gap-6 py-6">
                   <div className="flex flex-col items-center gap-3">
                     <Smartphone className="w-8 h-8 text-court-green" />
                     <p className="text-sm text-muted-foreground text-center">
-                      Scan the QR code with your phone to download the app
+                      {t("download.scanQR")}
                     </p>
                   </div>
                   <div className="bg-white p-4 rounded-2xl shadow-lg">
                     <img
-                      src={`https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent("https://offcourtz.com")}`}
+                      src={`https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent("https://offcourtz.com/download")}`}
                       alt="Download OffCourtz QR Code"
                       width={180}
                       height={180}
@@ -185,16 +186,19 @@ export function Navbar() {
               {link.label}
             </Link>
           ))}
-          <Button 
-            className="bg-court-green hover:bg-court-green/90 text-white w-full mt-2 rounded-xl gap-2" 
-            onClick={() => {
-              setIsOpen(false)
-              handleMobileDownload()
-            }}
-          >
-            <Download className="w-4 h-4" />
-            Download App
-          </Button>
+          <div className="flex items-center justify-between mt-2 gap-2">
+            <LanguageSwitcher />
+            <Button 
+              className="bg-court-green hover:bg-court-green/90 text-white flex-1 rounded-xl gap-2" 
+              onClick={() => {
+                setIsOpen(false)
+                handleMobileDownload()
+              }}
+            >
+              <Download className="w-4 h-4" />
+              {t("nav.downloadApp")}
+            </Button>
+          </div>
         </div>
       </div>
     </header>

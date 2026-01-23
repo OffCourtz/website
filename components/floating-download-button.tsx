@@ -48,8 +48,7 @@ export function FloatingDownloadButton() {
       <div className="fixed bottom-6 right-6 z-50">
         {isMobile ? (
           <Button
-            size="lg"
-            className="bg-court-green hover:bg-court-green/90 text-white h-14 px-6 rounded-xl shadow-2xl hover:shadow-3xl hover:scale-105 transition-all duration-300 font-semibold gap-2"
+            className="bg-court-green hover:bg-court-green/90 text-white h-12 px-6 rounded-xl shadow-2xl hover:shadow-3xl hover:scale-105 transition-all duration-300 font-semibold gap-2"
             onClick={handleMobileDownload}
           >
             <Download className="w-5 h-5" />
@@ -57,8 +56,7 @@ export function FloatingDownloadButton() {
           </Button>
         ) : (
           <Button
-            size="lg"
-            className="bg-court-green hover:bg-court-green/90 text-white h-14 px-6 rounded-xl shadow-2xl hover:shadow-3xl hover:scale-105 transition-all duration-300 font-semibold gap-2"
+            className="bg-court-green hover:bg-court-green/90 text-white h-12 px-6 rounded-xl shadow-2xl hover:shadow-3xl hover:scale-105 transition-all duration-300 font-semibold gap-2"
             onClick={() => setShowPopup(true)}
           >
             <Download className="w-5 h-5" />
@@ -92,7 +90,7 @@ export function FloatingDownloadButton() {
                 </div>
                 <div className="bg-white p-4 rounded-2xl shadow-lg">
                   <img
-                    src={`https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent("https://offcourtz.com")}`}
+                    src={`https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent("https://offcourtz.com/download")}`}
                     alt="Download OffCourtz QR Code"
                     width={160}
                     height={160}

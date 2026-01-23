@@ -12,8 +12,8 @@ const features = [
   "20+ technique parameters per shot",
   "All 900+ exercises with animations",
   "Progress tracking & score history",
-  "10+ languages supported",
-  "Offline mode—no internet needed",
+  "7 shot types supported",
+  "Fast, secure cloud processing",
   "New exercises added monthly",
   "Priority support",
 ]
@@ -67,7 +67,7 @@ export function PricingSection() {
 
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16 reveal">
-          <span className="inline-block px-3 sm:px-4 py-2 rounded-full bg-court-green/10 text-court-green text-xs sm:text-sm font-medium mb-4">
+          <span className="inline-block px-3 sm:px-4 py-2 rounded-xl bg-court-green/10 text-court-green text-xs sm:text-sm font-medium mb-4">
             Simple Pricing
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-charcoal mb-4 sm:mb-6 text-balance">
@@ -82,10 +82,10 @@ export function PricingSection() {
 
         {/* Single pricing card */}
         <div className="max-w-lg mx-auto reveal">
-          <div className="relative bg-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10 shadow-2xl border-2 border-court-green overflow-hidden">
+          <div className="relative bg-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10 shadow-2xl border-2 border-court-green overflow-visible">
             {/* Popular badge */}
-            <div className="absolute -top-0 left-1/2 -translate-x-1/2 -translate-y-1/2">
-              <div className="bg-court-green text-white text-xs sm:text-sm font-bold px-4 sm:px-6 py-1.5 sm:py-2 rounded-full shadow-lg flex items-center gap-2">
+            <div className="absolute -top-4 left-1/2 -translate-x-1/2">
+              <div className="bg-court-green text-white text-xs sm:text-sm font-bold px-4 sm:px-6 py-1.5 sm:py-2 rounded-xl shadow-lg flex items-center gap-2 whitespace-nowrap">
                 <Sparkles className="w-3 h-3 sm:w-4 sm:h-4" />
                 Your AI Tennis Coach
               </div>
@@ -106,7 +106,7 @@ export function PricingSection() {
             <ul className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
               {features.map((feature, i) => (
                 <li key={i} className="flex items-start gap-3">
-                  <div className="w-5 h-5 rounded-full bg-court-green flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-xl bg-court-green flex items-center justify-center shrink-0 mt-0.5">
                     <Check className="w-3 h-3 text-white" />
                   </div>
                   <span className="text-sm sm:text-base text-charcoal">{feature}</span>
@@ -117,7 +117,7 @@ export function PricingSection() {
             {/* CTA */}
             {isMobile ? (
               <Button
-                className="w-full h-14 sm:h-16 rounded-xl sm:rounded-2xl text-base sm:text-lg font-semibold gap-2 bg-court-green hover:bg-court-green/90 text-white shadow-lg hover:shadow-xl"
+                className="w-full h-12 rounded-xl font-semibold gap-2 bg-court-green hover:bg-court-green/90 text-white shadow-lg hover:shadow-xl"
                 onClick={handleMobileDownload}
               >
                 <Download className="w-5 h-5" />
@@ -126,7 +126,7 @@ export function PricingSection() {
             ) : (
               <div className="flex flex-col sm:flex-row gap-3">
                 <Button
-                  className="flex-1 h-14 sm:h-16 rounded-xl sm:rounded-2xl text-base font-semibold gap-2 bg-charcoal hover:bg-charcoal/90 text-white shadow-lg hover:shadow-xl"
+                  className="flex-1 h-12 rounded-xl font-semibold gap-2 bg-charcoal hover:bg-charcoal/90 text-white shadow-lg hover:shadow-xl"
                   asChild
                 >
                   <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
@@ -137,7 +137,7 @@ export function PricingSection() {
                   </a>
                 </Button>
                 <Button
-                  className="flex-1 h-14 sm:h-16 rounded-xl sm:rounded-2xl text-base font-semibold gap-2 bg-court-green hover:bg-court-green/90 text-white shadow-lg hover:shadow-xl"
+                  className="flex-1 h-12 rounded-xl font-semibold gap-2 bg-court-green hover:bg-court-green/90 text-white shadow-lg hover:shadow-xl"
                   asChild
                 >
                   <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">
@@ -161,7 +161,7 @@ export function PricingSection() {
 
         {/* Trust badges - Better mobile wrapping */}
         <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 mt-8 sm:mt-12 reveal">
-          {["Cancel anytime", "7-day free trial", "No hidden fees", "Works offline"].map(
+          {["Cancel anytime", "7-day free trial", "No hidden fees", "Secure processing"].map(
             (badge, index) => (
               <div key={index} className="flex items-center gap-1.5 sm:gap-2 text-muted-foreground">
                 <Check className="w-3 h-3 sm:w-4 sm:h-4 text-court-green" />

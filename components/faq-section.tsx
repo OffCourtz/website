@@ -17,12 +17,12 @@ const faqs = [
   {
     question: "Do I need special equipment to record?",
     answer:
-      "Nope! Just your phone. Prop it against your bag, lean it on the fence, use a water bottle as a stand—whatever works. Our AI is smart enough to track you even with imperfect camera angles. Natural lighting works best, but you don't need a film crew.",
+      "Nope! Just your phone. Prop it against your bag, lean it on the fence, use a water bottle as a stand—whatever works. For best results, record from a side angle so the AI can clearly see your technique. Natural lighting works best, but you don't need a film crew.",
   },
   {
     question: "How is this different from other tennis apps?",
     answer:
-      "Most apps drown you in stats that mean nothing or focus on fitness over technique. OffCourtz is technique-first: real AI video analysis, 20+ scored parameters, and 900+ exercises matched to YOUR specific weaknesses. Plus, everything runs on-device—no uploads, instant results, works offline.",
+      "Most apps drown you in stats that mean nothing or focus on fitness over technique. OffCourtz is technique-first: real AI video analysis, 20+ scored parameters, and 900+ exercises matched to YOUR specific weaknesses. Fast, secure processing with results in seconds.",
   },
   {
     question: "Where is the app available?",
@@ -35,9 +35,9 @@ const faqs = [
       "Because AI coaching at scale costs a fraction of human coaching. A traditional coach charges €50-100/hour. We believe everyone deserves access to quality tennis instruction, not just those who can afford €200+/month. €9.99 lets us build a sustainable business while keeping coaching accessible.",
   },
   {
-    question: "Does it work offline?",
+    question: "How long does the analysis take?",
     answer:
-      "Yes! All AI processing happens on YOUR phone. No internet needed during practice. This means instant analysis (no waiting for uploads), complete privacy (your videos stay yours), and it works anywhere—even courts with terrible WiFi.",
+      "Just seconds! Upload your video and our AI processes it quickly in the cloud. You'll get detailed feedback on 20+ technique parameters almost instantly, so you can make adjustments and get back to practicing.",
   },
   {
     question: "Can I cancel anytime?",

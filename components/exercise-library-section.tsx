@@ -23,12 +23,7 @@ const exercises = [
   { name: "Slice Backhand Control", category: "Backhand", level: "Advanced", duration: "10 min" },
 ]
 
-const scrollToWaitlist = () => {
-  const waitlistSection = document.getElementById("waitlist")
-  if (waitlistSection) {
-    waitlistSection.scrollIntoView({ behavior: "smooth" })
-  }
-}
+
 
 export function ExerciseLibrarySection() {
   const [activeCategory, setActiveCategory] = useState(0)
@@ -79,7 +74,7 @@ export function ExerciseLibrarySection() {
               <span className="gradient-text">Zero Confusion.</span>
             </h2>
             <p className="text-base sm:text-lg text-muted-foreground mb-6 sm:mb-8 leading-relaxed">
-              From grip basics to advanced topspin, we've got 900+ ways to level up. Each exercise comes with animated
+              From your first time on court to having amazing biomechanics, we've got 900+ ways to level up. Each exercise comes with animated
               demonstrations even a complete beginner can follow. No more YouTube rabbit holes.
             </p>
 

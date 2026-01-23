@@ -72,7 +72,7 @@ export function HeroSection() {
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-20 items-center">
           <div className="space-y-6 sm:space-y-8 text-center lg:text-left lg:pr-8 md:ml-4 lg:ml-12">
             <div className="flex flex-wrap items-center gap-2 justify-center lg:justify-start animate-slide-up">
-              <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-court-green/20 border border-court-green/30 text-charcoal text-xs sm:text-sm font-medium">
+              <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-xl bg-court-green/20 border border-court-green/30 text-charcoal text-xs sm:text-sm font-medium">
                 <Zap className="w-3 h-3 sm:w-4 sm:h-4 text-court-green" />
                 <span>Now Available</span>
                 <span className="flex h-2 w-2 relative">
@@ -111,8 +111,7 @@ export function HeroSection() {
               {isMobile ? (
                 <div className="max-w-md mx-auto lg:mx-0">
                   <Button
-                    size="lg"
-                    className="bg-court-green hover:bg-court-green/90 text-white h-14 sm:h-16 px-8 sm:px-10 rounded-xl sm:rounded-2xl shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 font-semibold gap-2 w-full sm:w-auto"
+                    className="bg-court-green hover:bg-court-green/90 text-white h-12 px-6 rounded-xl shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 font-semibold gap-2 w-full sm:w-auto"
                     onClick={handleMobileDownload}
                   >
                     <Download className="w-5 h-5" />
@@ -122,7 +121,7 @@ export function HeroSection() {
               ) : (
                 <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto lg:mx-0">
                   <Button
-                    className="flex-1 bg-charcoal hover:bg-charcoal/90 text-white gap-2 h-14 sm:h-16 rounded-xl sm:rounded-2xl font-semibold shadow-lg hover:shadow-xl transition-all"
+                    className="flex-1 bg-charcoal hover:bg-charcoal/90 text-white gap-2 h-12 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all"
                     asChild
                   >
                     <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
@@ -133,7 +132,7 @@ export function HeroSection() {
                     </a>
                   </Button>
                   <Button
-                    className="flex-1 bg-court-green hover:bg-court-green/90 text-white gap-2 h-14 sm:h-16 rounded-xl sm:rounded-2xl font-semibold shadow-lg hover:shadow-xl transition-all"
+                    className="flex-1 bg-court-green hover:bg-court-green/90 text-white gap-2 h-12 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all"
                     asChild
                   >
                     <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">

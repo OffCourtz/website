@@ -53,17 +53,17 @@ export function CtaSection() {
     <section id="download" ref={sectionRef} className="py-16 sm:py-24 md:py-32 bg-charcoal relative overflow-hidden">
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-0 left-1/4 w-64 sm:w-96 h-64 sm:h-96 bg-court-green/20 rounded-full blur-3xl animate-float" />
-        <div className="absolute bottom-0 right-1/4 w-48 sm:w-80 h-48 sm:h-80 bg-tennis-yellow/10 rounded-full blur-3xl animate-float-delayed" />
+        <div className="absolute top-0 left-1/4 w-64 sm:w-96 h-64 sm:h-96 bg-court-green/20 rounded-xl blur-3xl animate-float" />
+        <div className="absolute bottom-0 right-1/4 w-48 sm:w-80 h-48 sm:h-80 bg-tennis-yellow/10 rounded-xl blur-3xl animate-float-delayed" />
 
         {/* Floating tennis balls */}
-        <div className="hidden sm:block absolute top-20 right-[15%] w-6 h-6 bg-tennis-yellow rounded-full opacity-60 animate-tennis-bounce" />
-        <div className="hidden sm:block absolute bottom-32 left-[20%] w-4 h-4 bg-tennis-yellow rounded-full opacity-40 animate-tennis-bounce delay-300" />
+        <div className="hidden sm:block absolute top-20 right-[15%] w-6 h-6 bg-tennis-yellow rounded-xl opacity-60 animate-tennis-bounce" />
+        <div className="hidden sm:block absolute bottom-32 left-[20%] w-4 h-4 bg-tennis-yellow rounded-xl opacity-40 animate-tennis-bounce delay-300" />
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center reveal">
-          <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-white/10 text-white text-xs sm:text-sm font-medium mb-6 sm:mb-8">
+          <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl bg-white/10 text-white text-xs sm:text-sm font-medium mb-6 sm:mb-8">
             <Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-tennis-yellow" />
             Available Now
           </div>
@@ -82,8 +82,7 @@ export function CtaSection() {
           <div className="max-w-md mx-auto mb-8 sm:mb-12">
             {isMobile ? (
               <Button
-                size="lg"
-                className="bg-tennis-yellow hover:bg-tennis-yellow/90 text-charcoal h-14 sm:h-16 px-8 sm:px-10 rounded-xl sm:rounded-2xl shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 font-semibold gap-2"
+                className="bg-tennis-yellow hover:bg-tennis-yellow/90 text-charcoal h-12 px-6 rounded-xl shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 font-semibold gap-2"
                 onClick={handleMobileDownload}
               >
                 <Download className="w-5 h-5" />
@@ -99,7 +98,7 @@ export function CtaSection() {
                 </div>
                 <div className="bg-white p-4 rounded-2xl shadow-lg">
                   <img
-                    src={`https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent("https://offcourtz.com")}`}
+                    src={`https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent("https://offcourtz.com/download")}`}
                     alt="Download OffCourtz QR Code"
                     width={160}
                     height={160}
@@ -139,7 +138,7 @@ export function CtaSection() {
             <span>€9.99/month</span>
             <span>7-day free trial</span>
             <span>Cancel anytime</span>
-            <span className="hidden sm:inline">Works offline</span>
+            <span className="hidden sm:inline">Secure processing</span>
           </div>
         </div>
       </div>

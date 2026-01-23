@@ -12,7 +12,7 @@ import { FaqSection } from "@/components/faq-section"
 import { CommunitySection } from "@/components/community-section"
 import { CtaSection } from "@/components/cta-section"
 import { Footer } from "@/components/footer"
-import { LaunchCountdownSection } from "@/components/launch-countdown-section"
+import { FloatingDownloadButton } from "@/components/floating-download-button"
 
 export default function Home() {
   return (
@@ -31,6 +31,7 @@ export default function Home() {
       <CommunitySection />
       <CtaSection />
       <Footer />
+      <FloatingDownloadButton />
     </main>
   )
 }

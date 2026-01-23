@@ -113,7 +113,7 @@ export function HeroSection() {
               </h1>
               <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground leading-relaxed max-w-lg mx-auto lg:mx-0 animate-slide-up delay-200 text-pretty">
                 Record your serve, forehand, or backhand. Get{" "}
-                <span className="text-court-green font-semibold">instant AI analysis</span> with scores on 15+ technique
+                <span className="text-court-green font-semibold">instant AI analysis</span> with scores on 20+
                 parameters. Your affordable personal coach—always in your pocket.
               </p>
             </div>

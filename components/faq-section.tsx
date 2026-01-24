@@ -1,7 +1,12 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { ChevronDown, MessageCircle } from "lucide-react"
+import Link from "next/link"
+import { ChevronDown, MessageCircle, ArrowRight } from "lucide-react"
+import { Button } from "@/components/ui/button"
+
+const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.offcourtz&pcampaignid=web_share"
+const APP_STORE_URL = "https://apps.apple.com/gb/app/offcourtz/id6456525563"
 
 const faqs = [
   {
@@ -12,12 +17,12 @@ const faqs = [
   {
     question: "What shots can I analyze?",
     answer:
-      "Currently: Serve, Forehand, Single-handed Backhand, Two-handed Backhand, Forehand Volley, Backhand Volley, Overhead Smash, and Slice. We're adding more shot types regularly based on user feedback. Each shot type has its own specialized analysis model.",
+      "Currently: Serve, Forehand, Single-handed Backhand, Two-handed Backhand, Forehand Volley, Backhand Volley, and Overhead Smash. We're adding more shot types regularly based on user feedback. Each shot type has its own specialized analysis model.",
   },
   {
     question: "Do I need special equipment to record?",
     answer:
-      "Nope! Just your phone. Prop it against your bag, lean it on the fence, use a water bottle as a stand—whatever works. For best results, record from a side angle so the AI can clearly see your technique. Natural lighting works best, but you don't need a film crew.",
+      "Just your phone! For best results, use a tripod or ask a friend to hold the camera. Record from a side angle so the AI can clearly see your technique. Natural lighting works best.",
   },
   {
     question: "How is this different from other tennis apps?",
@@ -26,18 +31,7 @@ const faqs = [
   },
   {
     question: "Where is the app available?",
-    answer:
-      "OffCourtz is now live and available on both the App Store and Google Play Store! Download it today and start improving your tennis technique with AI-powered coaching.",
-  },
-  {
-    question: "Why €9.99/month? How can you offer this so cheap?",
-    answer:
-      "Because AI coaching at scale costs a fraction of human coaching. A traditional coach charges €50-100/hour. We believe everyone deserves access to quality tennis instruction, not just those who can afford €200+/month. €9.99 lets us build a sustainable business while keeping coaching accessible.",
-  },
-  {
-    question: "How long does the analysis take?",
-    answer:
-      "Just seconds! Upload your video and our AI processes it quickly in the cloud. You'll get detailed feedback on 20+ technique parameters almost instantly, so you can make adjustments and get back to practicing.",
+    isRich: true,
   },
   {
     question: "Can I cancel anytime?",
@@ -96,12 +90,12 @@ export function FaqSection() {
                   <p className="text-xs sm:text-sm text-muted-foreground">We're here to help</p>
                 </div>
               </div>
-              <a
-                href="mailto:hello@offcourtz.com"
-                className="inline-flex items-center text-court-green font-medium hover:underline text-sm sm:text-base"
-              >
-                hello@offcourtz.com
-              </a>
+              <Button asChild className="bg-court-green hover:bg-court-green/90 text-white h-10 px-4 rounded-xl font-medium gap-2">
+                <Link href="/faq#contact">
+                  Contact Us
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </Button>
             </div>
           </div>
 
@@ -126,7 +120,7 @@ export function FaqSection() {
                     {faq.question}
                   </h3>
                   <div
-                    className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full ${openIndex === index ? "bg-court-green" : "bg-muted"} flex items-center justify-center shrink-0 transition-all`}
+                    className={`w-7 h-7 sm:w-8 sm:h-8 rounded-xl ${openIndex === index ? "bg-court-green" : "bg-muted"} flex items-center justify-center shrink-0 transition-all`}
                   >
                     <ChevronDown
                       className={`w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300 ${
@@ -142,11 +136,37 @@ export function FaqSection() {
                   }`}
                 >
                   <div className="px-4 sm:px-6 pb-4 sm:pb-6">
-                    <p className="text-muted-foreground leading-relaxed text-sm sm:text-base">{faq.answer}</p>
+                    <p className="text-muted-foreground leading-relaxed text-sm sm:text-base">
+                      {faq.isRich ? (
+                        <>
+                          OffCourtz is now live and available worldwide on both the{" "}
+                          <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="text-court-green hover:underline font-medium">
+                            App Store
+                          </a>{" "}
+                          and{" "}
+                          <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="text-court-green hover:underline font-medium">
+                            Google Play Store
+                          </a>
+                          ! Download it today and start improving your tennis technique with AI-powered coaching.
+                        </>
+                      ) : (
+                        faq.answer
+                      )}
+                    </p>
                   </div>
                 </div>
               </div>
             ))}
+
+            {/* View All FAQs Button */}
+            <div className="pt-4 sm:pt-6">
+              <Button asChild variant="outline" className="w-full h-12 rounded-xl font-semibold gap-2 border-court-green text-court-green hover:bg-court-green hover:text-white bg-transparent">
+                <Link href="/faq">
+                  View All FAQs & Contact Us
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </Button>
+            </div>
           </div>
         </div>
       </div>

@@ -8,7 +8,7 @@ const testimonials = [
   {
     name: "Thomas van der Berg",
     role: "Complete Beginner",
-    location: "Amsterdam, Netherlands",
+    location: "Amsterdam, NL",
     timeline: "3 weeks using app",
     content:
       "I started with zero tennis experience. The AI broke down my forehand into steps I could actually understand. After 3 weeks, I'm hitting shots I never thought possible. This app is incredible!",
@@ -17,20 +17,20 @@ const testimonials = [
     highlight: "From zero to consistent rallies",
   },
   {
-    name: "Lisa de Jong",
+    name: "Sarah Mitchell",
     role: "Returning Player",
-    location: "Rotterdam, Netherlands",
+    location: "London, UK",
     timeline: "4 weeks using app",
     content:
-      "Picked up tennis again after 10 years. The 15 parameters thing sounded like marketing until I saw my serve analysis—it caught things I never noticed. The matched exercises actually fixed my issues.",
+      "Picked up tennis again after 10 years. The 20+ parameters thing sounded like marketing until I saw my serve analysis—it caught things I never noticed. The matched exercises actually fixed my issues.",
     rating: 5,
     avatar: "/dutch-woman-tennis-player-smiling.jpg",
     highlight: "Fixed 10 years of bad habits",
   },
   {
-    name: "Mark Jansen",
+    name: "Michael Torres",
     role: "Club Player",
-    location: "Utrecht, Netherlands",
+    location: "Miami, USA",
     timeline: "6 weeks using app",
     content:
       "Was skeptical about AI coaching—thought it was just a gimmick. But the frame-by-frame analysis is legit. My backhand score went from 62 to 84 in six weeks. That's real progress I can measure.",
@@ -39,9 +39,9 @@ const testimonials = [
     highlight: "Backhand score: 62 → 84",
   },
   {
-    name: "Emma Bakker",
+    name: "Emma Schmidt",
     role: "Tennis Mom",
-    location: "The Hague, Netherlands",
+    location: "Berlin, Germany",
     timeline: "5 weeks using app",
     content:
       "Between work and kids, I get maybe 30 minutes to practice. €9.99 for unlimited AI coaching? No brainer. The app is so easy to use. Finally improving without expensive lessons!",
@@ -187,7 +187,7 @@ export function TestimonialsSection() {
                   variant="outline"
                   size="icon"
                   onClick={prevTestimonial}
-                  className="rounded-full border-border hover:bg-court-green hover:text-white hover:border-court-green bg-transparent w-8 h-8 sm:w-10 sm:h-10 md:w-11 md:h-11"
+                  className="rounded-xl border-border hover:bg-court-green hover:text-white hover:border-court-green bg-transparent w-8 h-8 sm:w-10 sm:h-10 md:w-11 md:h-11"
                 >
                   <ChevronLeft className="w-3.5 h-3.5 sm:w-4 sm:h-4 md:w-5 md:h-5" />
                 </Button>
@@ -195,7 +195,7 @@ export function TestimonialsSection() {
                   variant="outline"
                   size="icon"
                   onClick={nextTestimonial}
-                  className="rounded-full border-border hover:bg-court-green hover:text-white hover:border-court-green bg-transparent w-8 h-8 sm:w-10 sm:h-10 md:w-11 md:h-11"
+                  className="rounded-xl border-border hover:bg-court-green hover:text-white hover:border-court-green bg-transparent w-8 h-8 sm:w-10 sm:h-10 md:w-11 md:h-11"
                 >
                   <ChevronRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 md:w-5 md:h-5" />
                 </Button>

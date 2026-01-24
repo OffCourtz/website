@@ -100,7 +100,7 @@ export function ExerciseLibrarySection() {
                 <button
                   key={index}
                   onClick={() => handleCategoryClick(index)}
-                  className={`px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-medium transition-all ${
+                  className={`px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-medium transition-all ${
                     activeCategory === index
                       ? "bg-court-green text-white shadow-lg"
                       : "bg-card border border-border hover:border-court-green"
@@ -150,7 +150,7 @@ export function ExerciseLibrarySection() {
             <div className="mt-6 text-center">
               <Button
                 variant="outline"
-                className="rounded-full gap-2 border-court-green text-court-green hover:bg-court-green hover:text-white bg-transparent"
+                className="rounded-xl h-12 gap-2 border-court-green text-court-green hover:bg-court-green hover:text-white bg-transparent"
                 onClick={scrollToDownload}
               >
                 <Dumbbell className="w-4 h-4" />

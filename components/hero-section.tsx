@@ -74,7 +74,7 @@ export function HeroSection() {
             <div className="flex flex-wrap items-center gap-2 justify-center lg:justify-start animate-slide-up">
               <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-xl bg-court-green/20 border border-court-green/30 text-charcoal text-xs sm:text-sm font-medium">
                 <Zap className="w-3 h-3 sm:w-4 sm:h-4 text-court-green" />
-                <span>Now Available</span>
+                <span>AI-Powered Tennis Coach</span>
                 <span className="flex h-2 w-2 relative">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-court-green opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-court-green"></span>
@@ -84,10 +84,10 @@ export function HeroSection() {
 
             <div className="space-y-3 sm:space-y-4">
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-bold text-charcoal leading-[1.1] animate-slide-up delay-100">
-                Pro AI Tennis Coaching.
+                Your Personal
                 <br />
                 <span className="relative inline-block">
-                  <span className="gradient-text">€9.99/Month.</span>
+                  <span className="gradient-text">AI Tennis Coach</span>
                   <svg className="absolute -bottom-1 sm:-bottom-2 left-0 w-full" viewBox="0 0 300 12" fill="none">
                     <path
                       d="M2 10C50 2 150 2 298 10"
@@ -100,9 +100,7 @@ export function HeroSection() {
                 </span>
               </h1>
               <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground leading-relaxed max-w-lg mx-auto lg:mx-0 animate-slide-up delay-200 text-pretty">
-                Record your serve, forehand, or backhand. Get{" "}
-                <span className="text-court-green font-semibold">instant AI analysis</span> with scores on 20+
-                parameters. Your affordable personal coach—always in your pocket.
+                Get instant AI feedback on every shot. Analyse. Fix. Improve.
               </p>
             </div>
 
@@ -145,7 +143,7 @@ export function HeroSection() {
                 </div>
               )}
               <p className="text-sm text-muted-foreground mt-3 text-center lg:text-left">
-                7-day free trial. Cancel anytime.
+                3 free analyses to try. Cancel anytime.
               </p>
             </div>
 
@@ -166,7 +164,7 @@ export function HeroSection() {
                     <Star key={i} className="w-3 h-3 sm:w-4 sm:h-4 fill-tennis-yellow text-tennis-yellow" />
                   ))}
                 </div>
-                <span className="text-xs sm:text-sm text-muted-foreground">Loved by tennis players worldwide</span>
+                <span className="text-xs sm:text-sm text-muted-foreground">For tennis players worldwide</span>
               </div>
             </div>
           </div>
@@ -207,24 +205,24 @@ export function HeroSection() {
                 </div>
               </div>
 
-              <div className="absolute -left-4 sm:-left-16 top-16 sm:top-24 glass rounded-xl sm:rounded-2xl p-2 sm:p-4 shadow-xl animate-float max-w-[140px] sm:max-w-[180px]">
+              <div className="absolute -left-4 sm:-left-16 top-16 sm:top-24 glass rounded-xl p-2 sm:p-4 shadow-xl animate-float max-w-[140px] sm:max-w-[180px]">
                 <div className="flex items-center gap-2 sm:gap-3">
-                  <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-court-green flex items-center justify-center">
+                  <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-court-green flex items-center justify-center">
                     <Zap className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
                   </div>
                   <div>
-                    <div className="text-[10px] sm:text-xs text-muted-foreground">Parameters</div>
-                    <div className="font-bold text-charcoal text-sm sm:text-base">20+ Scored</div>
+                    <div className="text-[10px] sm:text-xs text-muted-foreground">20+ Parameters</div>
+                    <div className="font-bold text-charcoal text-sm sm:text-base">Analyzed</div>
                   </div>
                 </div>
               </div>
 
-              <div className="absolute -right-2 sm:-right-12 top-32 sm:top-48 glass rounded-xl sm:rounded-2xl p-2 sm:p-4 shadow-xl animate-float-delayed max-w-[120px] sm:max-w-[160px]">
+              <div className="absolute -right-2 sm:-right-12 top-32 sm:top-48 glass rounded-xl p-2 sm:p-4 shadow-xl animate-float-delayed max-w-[120px] sm:max-w-[160px]">
                 <div className="text-2xl sm:text-3xl font-bold text-court-green">900+</div>
                 <div className="text-[10px] sm:text-xs text-muted-foreground">Exercises</div>
               </div>
 
-              <div className="absolute -left-2 sm:-left-8 bottom-20 sm:bottom-32 glass rounded-xl sm:rounded-2xl p-2 sm:p-4 shadow-xl animate-float max-w-[160px] sm:max-w-[200px]">
+              <div className="absolute -left-2 sm:-left-8 bottom-20 sm:bottom-32 glass rounded-xl p-2 sm:p-4 shadow-xl animate-float max-w-[160px] sm:max-w-[200px]">
                 <div className="flex items-center gap-2 mb-1 sm:mb-2">
                   <div className="w-2 h-2 rounded-full bg-court-green animate-pulse" />
                   <span className="text-[10px] sm:text-xs font-medium text-court-green">Serve analyzed</span>

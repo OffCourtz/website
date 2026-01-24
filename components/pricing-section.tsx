@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react"
 import { Check, Sparkles, Download } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
-const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.offcourtz&pcampaignid=web_share"
+const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.offcourtz&utm_source=emea_Med"
 const APP_STORE_URL = "https://apps.apple.com/gb/app/offcourtz/id6456525563"
 
 const features = [
@@ -161,7 +161,7 @@ export function PricingSection() {
 
         {/* Trust badges - Better mobile wrapping */}
         <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 mt-8 sm:mt-12 reveal">
-          {["Cancel anytime", "7-day free trial", "No hidden fees", "Secure processing"].map(
+          {["Cancel anytime", "3 free analyses to try", "No hidden fees", "Secure processing"].map(
             (badge, index) => (
               <div key={index} className="flex items-center gap-1.5 sm:gap-2 text-muted-foreground">
                 <Check className="w-3 h-3 sm:w-4 sm:h-4 text-court-green" />

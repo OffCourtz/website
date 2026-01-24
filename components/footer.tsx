@@ -84,6 +84,8 @@ export function Footer() {
                 <li key={index}>
                   <Link
                     href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-white/60 hover:text-tennis-yellow transition-colors inline-flex items-center gap-1 group text-sm sm:text-base"
                   >
                     <span className="w-0 group-hover:w-2 h-0.5 bg-tennis-yellow transition-all duration-300" />

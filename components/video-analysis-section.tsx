@@ -11,7 +11,7 @@ const shotTypes = [
   { name: "Forehand Volley", icon: "⚡" },
   { name: "Backhand Volley", icon: "🔥" },
   { name: "Overhead Smash", icon: "💥" },
-  { name: "Slice", icon: "🌀" },
+  { name: "More coming soon", icon: "🔜" },
 ]
 
 const parameters = [
@@ -26,8 +26,8 @@ const parameters = [
 ]
 
 export function VideoAnalysisSection() {
-  const [activeShot, setActiveShot] = useState(0)
   const sectionRef = useRef<HTMLElement>(null)
+  const [activeShot, setActiveShot] = useState(0)
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -77,18 +77,17 @@ export function VideoAnalysisSection() {
               <h3 className="text-lg font-heading font-bold text-charcoal mb-4">Analyze Any Shot</h3>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
                 {shotTypes.map((shot, index) => (
-                  <button
+                  <div
                     key={index}
-                    onClick={() => setActiveShot(index)}
-                    className={`p-3 sm:p-4 rounded-xl sm:rounded-2xl text-center transition-all duration-300 ${
-                      activeShot === index
-                        ? "bg-court-green text-white shadow-lg scale-105"
-                        : "bg-card border border-border hover:border-court-green hover:shadow-md"
+                    className={`p-3 sm:p-4 rounded-xl sm:rounded-2xl text-center ${
+                      index === shotTypes.length - 1
+                        ? "bg-muted/50 border border-dashed border-border text-muted-foreground"
+                        : "bg-card border border-border"
                     }`}
                   >
                     <span className="text-xl sm:text-2xl mb-1 block">{shot.icon}</span>
                     <span className="text-xs sm:text-sm font-medium">{shot.name}</span>
-                  </button>
+                  </div>
                 ))}
               </div>
             </div>
@@ -96,7 +95,7 @@ export function VideoAnalysisSection() {
             {/* Process flow */}
             <div className="space-y-4">
               {[
-                { icon: Upload, title: "Record or Upload", desc: "Capture your shot from any angle" },
+                { icon: Upload, title: "Record or Upload", desc: "Capture your shot from a side angle" },
                 { icon: Brain, title: "AI Analyzes Frame-by-Frame", desc: "20+ parameters scored instantly" },
                 {
                   icon: Target,
@@ -138,7 +137,7 @@ export function VideoAnalysisSection() {
                 </div>
                 {/* Shot type badge */}
                 <div className="absolute top-3 left-3 bg-court-green text-white text-xs font-medium px-3 py-1 rounded-full">
-                  {shotTypes[activeShot].name}
+                  Serve
                 </div>
                 {/* Overall score */}
                 <div className="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-xl px-3 py-2 text-center">

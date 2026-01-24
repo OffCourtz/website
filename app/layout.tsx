@@ -2,7 +2,6 @@ import type React from "react"
 import type { Metadata, Viewport } from "next"
 import { Inter, Poppins } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
-import { I18nWrapper } from "@/components/i18n-wrapper"
 import "./globals.css"
 
 const inter = Inter({ subsets: ["latin"] })
@@ -36,9 +35,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body className={`font-sans antialiased`}>
-        <I18nWrapper>
-          {children}
-        </I18nWrapper>
+        {children}
         <Analytics />
       </body>
     </html>

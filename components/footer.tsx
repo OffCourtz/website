@@ -17,7 +17,7 @@ const footerLinks = {
 }
 
 const socialLinks = [
-  { icon: TikTok, href: "https://www.tiktok.com/@offcourtz", label: "TikTok" },
+  //{ icon: TikTok, href: "https://www.tiktok.com/@offcourtz", label: "TikTok" },
   { icon: Instagram, href: "https://www.instagram.com/offcourtz/", label: "Instagram" },
   { icon: Youtube, href: "https://www.youtube.com/@offcourtz", label: "YouTube" },
   { icon: Mail, href: "mailto:contact@offcourtz.com", label: "Email" },

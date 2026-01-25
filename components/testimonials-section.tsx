@@ -38,17 +38,17 @@ const testimonials = [
     avatar: "/middle-aged-man-tennis-player-portrait.jpg",
     highlight: "Backhand score: 62 → 84",
   },
-  {
-    name: "Emma Schmidt",
-    role: "Tennis Mom",
-    location: "Berlin, Germany",
-    timeline: "5 weeks using app",
-    content:
-      "Between work and kids, I get maybe 30 minutes to practice. €9.99 for unlimited AI coaching? No brainer. The app is so easy to use. Finally improving without expensive lessons!",
-    rating: 5,
-    avatar: "/woman-tennis-player-smiling-portrait.jpg",
-    highlight: "Pro coaching on a mom's schedule",
-  },
+  //{
+  //  name: "Emma Schmidt",
+  //  role: "Tennis Mom",
+  //  location: "Berlin, Germany",
+  //  timeline: "5 weeks using app",
+  //  content:
+  //    "Between work and kids, I get maybe 30 minutes to practice. €9.99 for unlimited AI coaching? No brainer. The app is so easy to use. Finally improving without expensive lessons!",
+  //  rating: 5,
+  //  avatar: "/woman-tennis-player-smiling-portrait.jpg",
+  //  highlight: "Pro coaching on a mom's schedule",
+  //},
 ]
 
 export function TestimonialsSection() {

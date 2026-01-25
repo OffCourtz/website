@@ -6,12 +6,12 @@ import { Button } from "@/components/ui/button"
 
 const testimonials = [
   {
-    name: "Thomas van der Berg",
-    role: "Complete Beginner",
+    name: "Alex Korzhikov",
+    role: "Beginner",
     location: "Amsterdam, NL",
     timeline: "3 weeks using app",
     content:
-      "I started with zero tennis experience. The AI broke down my forehand into steps I could actually understand. After 3 weeks, I'm hitting shots I never thought possible. This app is incredible!",
+      "I've been playing tennis for about two years, and the Offcourtz app helped me a lot improving my game. It breaks down shot technique, explains the physics of the game, and match tactics. I record my shots during the training, check in-app analytics, follow the exercises, and consistently feel my game improving.",
     rating: 5,
     avatar: "/dutch-man-tennis-player-portrait.jpg",
     highlight: "From zero to consistent rallies",

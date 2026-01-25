@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useRef } from "react"
-import { Target, Heart, Users, Globe, Zap, Rocket } from "lucide-react"
+import { Target, Heart, Users, Globe, Zap, User } from "lucide-react"
 
 export function AboutSection() {
   const sectionRef = useRef<HTMLElement>(null)
@@ -45,6 +45,13 @@ export function AboutSection() {
 
             <div className="space-y-4 sm:space-y-6">
               {[
+                {
+                  icon: User,
+                  title: "Person Behind the Screen",
+                  description:
+                    "I believe great tennis coaching should be available and affordable for every tennis player that wants to learn and improve to become the best version of themselves.",
+                  color: "bg-sky-blue",
+                },
                 {
                   icon: Target,
                   title: "Our Vision",
@@ -119,11 +126,11 @@ export function AboutSection() {
               <div className="absolute -right-2 sm:-right-8 bottom-1/3 glass rounded-xl sm:rounded-2xl p-3 sm:p-4 shadow-xl animate-float-delayed">
                 <div className="flex items-center gap-2 sm:gap-3">
                   <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-lg sm:rounded-xl bg-clay-orange flex items-center justify-center">
-                    <Rocket className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
+                    <User className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
                   </div>
                   <div>
-                    <div className="text-sm sm:text-base font-bold text-charcoal">NL → US → Global</div>
-                    <div className="text-[10px] sm:text-xs text-muted-foreground">Launch roadmap</div>
+                    <div className="text-sm sm:text-base font-bold text-charcoal">Raul van den Bedem</div>
+                    <div className="text-[10px] sm:text-xs text-muted-foreground">Founder</div>
                   </div>
                 </div>
               </div>

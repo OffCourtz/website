@@ -179,29 +179,11 @@ export function HeroSection() {
               <div className="relative w-56 sm:w-72 md:w-80 h-[440px] sm:h-[580px] md:h-[640px] bg-charcoal rounded-[2rem] sm:rounded-[3rem] p-2 sm:p-3 shadow-2xl transform hover:rotate-1 transition-transform duration-500">
                 <div className="absolute top-6 sm:top-8 left-1/2 -translate-x-1/2 w-16 sm:w-24 h-4 sm:h-6 bg-charcoal rounded-full z-10" />
                 <div className="w-full h-full bg-gradient-to-br from-court-green/20 to-sky-blue/20 rounded-[1.5rem] sm:rounded-[2.5rem] overflow-hidden relative">
-                  <div className="absolute inset-0 flex flex-col">
-                    <div className="bg-court-green p-3 text-white text-center text-sm font-medium">
-                      Forehand Analysis
-                    </div>
-                    <div className="flex-1 bg-muted/50 flex items-center justify-center">
-                      <div className="text-center p-4">
-                        <div className="w-20 h-20 rounded-full bg-court-green/20 flex items-center justify-center mx-auto mb-3">
-                          <Zap className="w-10 h-10 text-court-green" />
-                        </div>
-                        <p className="text-xs text-muted-foreground">Video Preview</p>
-                        <p className="text-[10px] text-muted-foreground/60">App screenshot placeholder</p>
-                      </div>
-                    </div>
-                    <div className="bg-background p-3">
-                      <div className="text-xs font-medium text-charcoal mb-2">Technique Score</div>
-                      <div className="flex items-center gap-2">
-                        <div className="flex-1 h-2 bg-muted rounded-full overflow-hidden">
-                          <div className="h-full w-[78%] bg-court-green rounded-full" />
-                        </div>
-                        <span className="text-sm font-bold text-court-green">78/100</span>
-                      </div>
-                    </div>
-                  </div>
+                  <img 
+                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/app%20screenshot%20placeholder-9LWI57hO3EHX79uPHznVvZYc6Jonms.png"
+                    alt="OffCourtz App - Serve Analysis Report showing score of 76 with video analysis and focus points"
+                    className="w-full h-full object-cover object-top"
+                  />
                 </div>
               </div>
 
@@ -234,15 +216,22 @@ export function HeroSection() {
 
               <div className="absolute -right-2 sm:-right-4 bottom-16 sm:bottom-24 glass rounded-xl p-2 sm:p-3 shadow-xl animate-float">
                 <div className="text-[9px] sm:text-[10px] text-muted-foreground mb-1">Analyze any shot</div>
-                <div className="flex flex-wrap gap-1">
-                  {["Serve", "Forehand", "Backhand"].map((shot) => (
-                    <span
-                      key={shot}
-                      className="text-[8px] sm:text-[9px] bg-tennis-yellow/20 text-charcoal px-1.5 py-0.5 rounded"
-                    >
-                      {shot}
-                    </span>
-                  ))}
+                <div className="flex gap-1">
+                  <img 
+                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/app%20screenshot%20placeholder-9LWI57hO3EHX79uPHznVvZYc6Jonms.png"
+                    alt="Serve analysis"
+                    className="w-8 h-10 sm:w-10 sm:h-12 object-cover rounded"
+                  />
+                  <img 
+                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/app%20screenshot%20placeholder-9LWI57hO3EHX79uPHznVvZYc6Jonms.png"
+                    alt="Forehand analysis"
+                    className="w-8 h-10 sm:w-10 sm:h-12 object-cover rounded"
+                  />
+                  <img 
+                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/app%20screenshot%20placeholder-9LWI57hO3EHX79uPHznVvZYc6Jonms.png"
+                    alt="Backhand analysis"
+                    className="w-8 h-10 sm:w-10 sm:h-12 object-cover rounded"
+                  />
                 </div>
               </div>
             </div>

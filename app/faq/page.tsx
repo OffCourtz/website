@@ -139,7 +139,7 @@ export default function FaqPage() {
             Back to home
           </Link>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-charcoal">
-            Frequently Asked <span className="gradient-text">Questions</span>
+            Help & <span className="gradient-text">Support</span>
           </h1>
           <p className="text-muted-foreground mt-4 max-w-2xl">
             Everything you need to know about OffCourtz. Can't find what you're looking for?{" "}

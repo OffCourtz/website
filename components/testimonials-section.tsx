@@ -234,9 +234,14 @@ export function TestimonialsSection() {
         <div className="mt-8 sm:mt-12 md:mt-16 max-w-2xl mx-auto reveal">
           <div className="bg-muted/50 rounded-xl sm:rounded-2xl p-4 sm:p-6 md:p-8 text-center border border-dashed border-border">
             <p className="text-xs sm:text-sm text-muted-foreground mb-1 sm:mb-2">Video Testimonials Coming Soon</p>
-            <p className="text-[10px] sm:text-xs text-muted-foreground/70">
+            <a 
+              href="https://www.instagram.com/offcourtz/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-[10px] sm:text-xs text-court-green hover:underline font-medium"
+            >
               Follow us on Instagram for video success stories
-            </p>
+            </a>
           </div>
         </div>
       </div>

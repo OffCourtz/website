@@ -5,7 +5,7 @@ import Link from "next/link"
 import { ChevronDown, MessageCircle, ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
-const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.offcourtz&pcampaignid=web_share"
+const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.offcourtz&utm_source=emea_Med"
 const APP_STORE_URL = "https://apps.apple.com/gb/app/offcourtz/id6456525563"
 
 const faqs = [
@@ -162,7 +162,7 @@ export function FaqSection() {
             <div className="pt-4 sm:pt-6">
               <Button asChild variant="outline" className="w-full h-12 rounded-xl font-semibold gap-2 border-court-green text-court-green hover:bg-court-green hover:text-white bg-transparent">
                 <Link href="/faq">
-                  View All FAQs & Contact Us
+                  Help & Support
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </Button>

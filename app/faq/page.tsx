@@ -91,6 +91,16 @@ const faqs = [
     question: "Will OffCourtz be coming to other racket sports?",
     answer: "We are planning to expand to other racket sports in 2026. Stay tuned!",
   },
+  {
+    question: "How is the score calculated?",
+    answer:
+      "Every shot is analysed based on 20+ technical parameters. Every parameter is set by looking at the biomechanical ranges of the top players. The analysis of your shot is being compared to those optimal ranges. Based on the deviation from that range a score is calculated for each parameter. For example if your knee bend is 10% off the range, your score on that parameter will be 90. The total score is the average of all parameter scores.",
+  },
+  {
+    question: "Why does the overlay not always look perfect?",
+    answer:
+      "We are constantly working to improve our AI model, our analyses and our overlays. The AI needs to calculate where on the screen to place the overlays based on the analysis and in case the player can improve a technical parameter, the AI needs to show the player how they should have performed. Sometimes the AI doesn't depict this as it should and as we would like yet, but with more training data and experience the model will get better in placing the overlays. We are updating and improving the type of overlays as well for an optimal user experience.",
+  },
 ]
 
 export default function FaqPage() {

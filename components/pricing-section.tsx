@@ -72,7 +72,7 @@ export function PricingSection() {
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-charcoal mb-4 sm:mb-6">
             <span className="block">Pro Coaching.</span>
-            <span className="gradient-text block">Coffee-Shop Price.</span>
+            <span className="gradient-text block">Flea Market Price.</span>
           </h2>
           <p className="text-base sm:text-xl text-muted-foreground px-4 sm:px-0">
             Less than one hour with a traditional coach. Unlimited improvement potential.

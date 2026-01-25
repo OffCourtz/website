@@ -17,10 +17,10 @@ const footerLinks = {
 }
 
 const socialLinks = [
-  { icon: Twitter, href: "#", label: "Twitter" },
-  { icon: Instagram, href: "#", label: "Instagram" },
-  { icon: Youtube, href: "#", label: "YouTube" },
-  { icon: Mail, href: "mailto:hello@offcourtz.com", label: "Email" },
+  { icon: TikTok, href: "https://www.tiktok.com/@offcourtz", label: "TikTok" },
+  { icon: Instagram, href: "https://www.instagram.com/offcourtz/", label: "Instagram" },
+  { icon: Youtube, href: "https://www.youtube.com/@offcourtz", label: "YouTube" },
+  { icon: Mail, href: "mailto:contact@offcourtz.com", label: "Email" },
 ]
 
 export function Footer() {

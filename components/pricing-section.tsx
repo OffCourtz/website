@@ -70,10 +70,9 @@ export function PricingSection() {
           <span className="inline-block px-3 sm:px-4 py-2 rounded-xl bg-court-green/10 text-court-green text-xs sm:text-sm font-medium mb-4">
             Simple Pricing
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-charcoal mb-4 sm:mb-6 text-balance">
-            Pro Coaching.
-            <br />
-            <span className="gradient-text">Coffee-Shop Price.</span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-charcoal mb-4 sm:mb-6">
+            <span className="block">Pro Coaching.</span>
+            <span className="gradient-text block">Coffee-Shop Price.</span>
           </h2>
           <p className="text-base sm:text-xl text-muted-foreground px-4 sm:px-0">
             Less than one hour with a traditional coach. Unlimited improvement potential.

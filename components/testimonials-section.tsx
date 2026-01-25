@@ -6,49 +6,49 @@ import { Button } from "@/components/ui/button"
 
 const testimonials = [
   {
-    name: "Thomas van der Berg",
-    role: "Complete Beginner",
+    name: "Alex Korzhikov",
+    role: "Beginner",
     location: "Amsterdam, NL",
     timeline: "3 weeks using app",
     content:
-      "I started with zero tennis experience. The AI broke down my forehand into steps I could actually understand. After 3 weeks, I'm hitting shots I never thought possible. This app is incredible!",
+      "I've been playing tennis for about two years, and the Offcourtz app helped me a lot improving my game. It breaks down shot technique, explains the physics of the game, and match tactics. I record my shots during the training, check in-app analytics, follow the exercises, and consistently feel my game improving.",
     rating: 5,
     avatar: "/dutch-man-tennis-player-portrait.jpg",
     highlight: "From zero to consistent rallies",
   },
+  //{
+  //  name: "Sarah Mitchell",
+  //  role: "Returning Player",
+  //  location: "London, UK",
+  //  timeline: "4 weeks using app",
+  //  content:
+  //    "Picked up tennis again after 10 years. The 20+ parameters thing sounded like marketing until I saw my serve analysis—it caught things I never noticed. The matched exercises actually fixed my issues.",
+  //  rating: 5,
+  //  avatar: "/dutch-woman-tennis-player-smiling.jpg",
+  //  highlight: "Fixed 10 years of bad habits",
+  //},
   {
-    name: "Sarah Mitchell",
-    role: "Returning Player",
-    location: "London, UK",
-    timeline: "4 weeks using app",
-    content:
-      "Picked up tennis again after 10 years. The 20+ parameters thing sounded like marketing until I saw my serve analysis—it caught things I never noticed. The matched exercises actually fixed my issues.",
-    rating: 5,
-    avatar: "/dutch-woman-tennis-player-smiling.jpg",
-    highlight: "Fixed 10 years of bad habits",
-  },
-  {
-    name: "Michael Torres",
+    name: "Igor",
     role: "Club Player",
-    location: "Miami, USA",
+    location: "Amsterdam, NL",
     timeline: "6 weeks using app",
     content:
-      "Was skeptical about AI coaching—thought it was just a gimmick. But the frame-by-frame analysis is legit. My backhand score went from 62 to 84 in six weeks. That's real progress I can measure.",
+      "After years of playing tennis, my progress had almost vanished and my skills plateaued. The Offcourtz app helped me discover “focus points” — concrete aspects of my technique that were holding me back. Now I feel empowered and back on a clear development track.",
     rating: 5,
     avatar: "/middle-aged-man-tennis-player-portrait.jpg",
     highlight: "Backhand score: 62 → 84",
   },
-  {
-    name: "Emma Schmidt",
-    role: "Tennis Mom",
-    location: "Berlin, Germany",
-    timeline: "5 weeks using app",
-    content:
-      "Between work and kids, I get maybe 30 minutes to practice. €9.99 for unlimited AI coaching? No brainer. The app is so easy to use. Finally improving without expensive lessons!",
-    rating: 5,
-    avatar: "/woman-tennis-player-smiling-portrait.jpg",
-    highlight: "Pro coaching on a mom's schedule",
-  },
+  //{
+  //  name: "Emma Schmidt",
+  //  role: "Tennis Mom",
+  //  location: "Berlin, Germany",
+  //  timeline: "5 weeks using app",
+  //  content:
+  //    "Between work and kids, I get maybe 30 minutes to practice. €9.99 for unlimited AI coaching? No brainer. The app is so easy to use. Finally improving without expensive lessons!",
+  //  rating: 5,
+  //  avatar: "/woman-tennis-player-smiling-portrait.jpg",
+  //  highlight: "Pro coaching on a mom's schedule",
+  //},
 ]
 
 export function TestimonialsSection() {
@@ -234,9 +234,14 @@ export function TestimonialsSection() {
         <div className="mt-8 sm:mt-12 md:mt-16 max-w-2xl mx-auto reveal">
           <div className="bg-muted/50 rounded-xl sm:rounded-2xl p-4 sm:p-6 md:p-8 text-center border border-dashed border-border">
             <p className="text-xs sm:text-sm text-muted-foreground mb-1 sm:mb-2">Video Testimonials Coming Soon</p>
-            <p className="text-[10px] sm:text-xs text-muted-foreground/70">
+            <a 
+              href="https://www.instagram.com/offcourtz/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-[10px] sm:text-xs text-court-green hover:underline font-medium"
+            >
               Follow us on Instagram for video success stories
-            </p>
+            </a>
           </div>
         </div>
       </div>

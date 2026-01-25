@@ -28,12 +28,12 @@ const testimonials = [
     highlight: "Fixed 10 years of bad habits",
   },
   {
-    name: "Michael Torres",
+    name: "Igor",
     role: "Club Player",
-    location: "Miami, USA",
+    location: "Amsterdam, NL",
     timeline: "6 weeks using app",
     content:
-      "Was skeptical about AI coaching—thought it was just a gimmick. But the frame-by-frame analysis is legit. My backhand score went from 62 to 84 in six weeks. That's real progress I can measure.",
+      "After years of playing tennis, my progress had almost vanished and my skills plateaued. The Offcourtz app helped me discover “focus points” — concrete aspects of my technique that were holding me back. Now I feel empowered and back on a clear development track.",
     rating: 5,
     avatar: "/middle-aged-man-tennis-player-portrait.jpg",
     highlight: "Backhand score: 62 → 84",

@@ -16,17 +16,17 @@ const testimonials = [
     avatar: "/dutch-man-tennis-player-portrait.jpg",
     highlight: "From zero to consistent rallies",
   },
-  {
-    name: "Sarah Mitchell",
-    role: "Returning Player",
-    location: "London, UK",
-    timeline: "4 weeks using app",
-    content:
-      "Picked up tennis again after 10 years. The 20+ parameters thing sounded like marketing until I saw my serve analysis—it caught things I never noticed. The matched exercises actually fixed my issues.",
-    rating: 5,
-    avatar: "/dutch-woman-tennis-player-smiling.jpg",
-    highlight: "Fixed 10 years of bad habits",
-  },
+  //{
+  //  name: "Sarah Mitchell",
+  //  role: "Returning Player",
+  //  location: "London, UK",
+  //  timeline: "4 weeks using app",
+  //  content:
+  //    "Picked up tennis again after 10 years. The 20+ parameters thing sounded like marketing until I saw my serve analysis—it caught things I never noticed. The matched exercises actually fixed my issues.",
+  //  rating: 5,
+  //  avatar: "/dutch-woman-tennis-player-smiling.jpg",
+  //  highlight: "Fixed 10 years of bad habits",
+  //},
   {
     name: "Igor",
     role: "Club Player",

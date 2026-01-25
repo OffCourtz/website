@@ -161,7 +161,7 @@ export function FaqSection() {
             {/* View All FAQs Button */}
             <div className="pt-4 sm:pt-6">
               <Button asChild variant="outline" className="w-full h-12 rounded-xl font-semibold gap-2 border-court-green text-court-green hover:bg-court-green hover:text-white bg-transparent">
-                <Link href="/faq">
+                <Link href="/faq#top">
                   Help & Support
                   <ArrowRight className="w-4 h-4" />
                 </Link>

@@ -98,16 +98,12 @@ export function AboutSection() {
           <div className="reveal relative order-1 lg:order-2">
             {/* Main image container */}
             <div className="relative">
-              <div className="aspect-[4/5] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-court-green/20 to-sky-blue/20">
-                <div className="w-full h-full flex items-center justify-center">
-                  <div className="text-center p-8">
-                    <div className="w-24 h-24 rounded-full bg-court-green/20 flex items-center justify-center mx-auto mb-4">
-                      <Users className="w-12 h-12 text-court-green" />
-                    </div>
-                    <p className="text-muted-foreground text-sm">Team Photo Placeholder</p>
-                    <p className="text-muted-foreground/60 text-xs mt-1">Coming after launch</p>
-                  </div>
-                </div>
+              <div className="aspect-[4/5] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl">
+                <img 
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Raul-jP2z5AGpr3UXkAEm8MxBrOwGkgllIt.png" 
+                  alt="Raul van den Bedem - Founder of OffCourtz" 
+                  className="w-full h-full object-cover"
+                />
               </div>
 
               {/* Floating stat cards */}

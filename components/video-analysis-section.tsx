@@ -126,22 +126,23 @@ export function VideoAnalysisSection() {
             <div className="bg-card rounded-2xl sm:rounded-3xl p-4 sm:p-6 shadow-2xl border border-border/50">
               {/* Video preview area */}
               <div className="aspect-video bg-gradient-to-br from-charcoal to-charcoal/80 rounded-xl sm:rounded-2xl mb-4 sm:mb-6 relative overflow-hidden">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="text-center">
-                    <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white/10 flex items-center justify-center mx-auto mb-3 hover:bg-white/20 transition-colors cursor-pointer group">
-                      <Play className="w-8 h-8 sm:w-10 sm:h-10 text-white group-hover:scale-110 transition-transform" />
-                    </div>
-                    <p className="text-white/60 text-sm">Video Analysis Preview</p>
-                    <p className="text-white/40 text-xs">Placeholder for demo video</p>
-                  </div>
-                </div>
+                <video 
+                  className="w-full h-full object-cover"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                >
+                  <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Serve%20%28Video%29-w0nHCWbs7aeUBCmdRBSqWgLKkAfyOY.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
                 {/* Shot type badge */}
                 <div className="absolute top-3 left-3 bg-court-green text-white text-xs font-medium px-3 py-1 rounded-full">
                   Serve
                 </div>
                 {/* Overall score */}
                 <div className="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-xl px-3 py-2 text-center">
-                  <div className="text-2xl font-bold text-court-green">78</div>
+                  <div className="text-2xl font-bold text-court-green">83</div>
                   <div className="text-[10px] text-muted-foreground">Overall</div>
                 </div>
               </div>
@@ -176,7 +177,7 @@ export function VideoAnalysisSection() {
                   <div>
                     <p className="text-sm font-medium text-charcoal">Focus on: Weight Transfer</p>
                     <p className="text-xs text-muted-foreground mt-1">
-                      Your score of 65% indicates room for improvement. We've matched 5 focus points customized to help you improve.
+                      Your score of 83% indicates room for improvement. We've matched 5 focus points customized to help you improve.
                     </p>
                   </div>
                 </div>

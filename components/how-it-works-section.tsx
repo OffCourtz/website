@@ -96,21 +96,6 @@ export function HowItWorksSection() {
           </p>
         </div>
 
-        {/* Video Section */}
-        <div className="max-w-3xl mx-auto mb-12 sm:mb-20 reveal">
-          <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl bg-charcoal">
-            <video 
-              className="w-full aspect-video object-cover"
-              controls
-              poster="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/app%20screenshot%20placeholder-9LWI57hO3EHX79uPHznVvZYc6Jonms.png"
-            >
-              <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Serve%20%28Video%29-6LSbbk4J38KxwqwcogaanDtBj76b7z.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
-          </div>
-          <p className="text-center text-sm text-muted-foreground mt-4">Watch how OffCourtz analyzes your tennis technique</p>
-        </div>
-
         {/* Desktop layout */}
         <div className="hidden lg:block reveal">
           <div className="relative">

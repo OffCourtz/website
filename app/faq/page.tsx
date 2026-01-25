@@ -13,7 +13,14 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group"
 const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.offcourtz&utm_source=emea_Med"
 const APP_STORE_URL = "https://apps.apple.com/gb/app/offcourtz/id6456525563"
 
-const faqs = [
+type FAQ = {
+  question: string
+  answer?: string
+  isRich?: boolean
+  isCommunity?: boolean
+}
+
+const faqs: FAQ[] = [
   {
     question: "What is OffCourtz and how does it work?",
     answer:
@@ -84,8 +91,7 @@ const faqs = [
   },
   {
     question: "How do I get involved with the OffCourtz community?",
-    answer:
-      "Join our online forum on Facebook to get the best tips, ideas and advice from our growing community of passionate players around the world! You can also follow us on social: Instagram, Twitter, YouTube, and LinkedIn.",
+    isCommunity: true,
   },
   {
     question: "Will OffCourtz be coming to other racket sports?",
@@ -137,7 +143,7 @@ export default function FaqPage() {
   }
 
   return (
-    <main className="min-h-screen bg-background">
+    <main id="top" className="min-h-screen bg-background">
       {/* Header */}
       <div className="bg-muted/30 py-8 sm:py-12 border-b border-border">
         <div className="container mx-auto px-4 sm:px-6">
@@ -210,6 +216,22 @@ export default function FaqPage() {
                           Google Play Store
                         </a>
                         ! Download it today and start improving your tennis technique with AI-powered coaching.
+                      </>
+                    ) : faq.isCommunity ? (
+                      <>
+                        You can also follow us on social:{" "}
+                        <a href="https://www.instagram.com/offcourtz/" target="_blank" rel="noopener noreferrer" className="text-court-green hover:underline font-medium">
+                          Instagram
+                        </a>
+                        ,{" "}
+                        <a href="https://www.tiktok.com/@offcourtz" target="_blank" rel="noopener noreferrer" className="text-court-green hover:underline font-medium">
+                          TikTok
+                        </a>
+                        {" "}and{" "}
+                        <a href="https://www.youtube.com/@OffCourtz" target="_blank" rel="noopener noreferrer" className="text-court-green hover:underline font-medium">
+                          YouTube
+                        </a>
+                        .
                       </>
                     ) : (
                       faq.answer

@@ -33,10 +33,21 @@ const testimonials = [
     location: "Amsterdam, NL",
     timeline: "6 weeks using app",
     content:
-      "After years of playing tennis, my progress had almost vanished and my skills plateaued. The Offcourtz app helped me discover “focus points” — concrete aspects of my technique that were holding me back. Now I feel empowered and back on a clear development track.",
+      "After years of playing tennis, my progress had almost vanished and my skills plateaued. The Offcourtz app helped me discover "focus points" — concrete aspects of my technique that were holding me back. Now I feel empowered and back on a clear development track.",
     rating: 5,
     //avatar: "/middle-aged-man-tennis-player-portrait.jpg",
     highlight: "Backhand score: 62 → 84",
+  },
+  {
+    name: "Danny",
+    role: "Expert",
+    location: "Netherlands",
+    timeline: "Tennis coaching anywhere anytime",
+    content:
+      "With Offcourtz I always have the possibility to practice and improve my game anywhere I go. Its hard for me to plan physical tennis lessons with a tennis coach, but with the app I can analyse my swings, improve my technique and plan my training whenever I have time",
+    rating: 5,
+    avatar: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Danny-5T0a56mP8osypPJ4bivgTo2THrtgeo.jpeg",
+    highlight: "Tennis coaching anywhere anytime",
   },
   //{
   //  name: "Emma Schmidt",

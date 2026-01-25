@@ -20,7 +20,7 @@ const socialLinks = [
   { icon: Twitter, href: "#", label: "Twitter" },
   { icon: Instagram, href: "#", label: "Instagram" },
   { icon: Youtube, href: "#", label: "YouTube" },
-  { icon: Mail, href: "mailto:hello@offcourtz.com", label: "Email" },
+  { icon: Mail, href: "mailto:contact@offcourtz.com", label: "Email" },
 ]
 
 export function Footer() {

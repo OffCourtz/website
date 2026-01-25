@@ -13,7 +13,7 @@ const testimonials = [
     content:
       "I've been playing tennis for about two years, and the Offcourtz app helped me a lot improving my game. It breaks down shot technique, explains the physics of the game, and match tactics. I record my shots during the training, check in-app analytics, follow the exercises, and consistently feel my game improving.",
     rating: 5,
-    avatar: "/dutch-man-tennis-player-portrait.jpg",
+    //avatar: "/dutch-man-tennis-player-portrait.jpg",
     highlight: "From zero to consistent rallies",
   },
   //{
@@ -35,7 +35,7 @@ const testimonials = [
     content:
       "After years of playing tennis, my progress had almost vanished and my skills plateaued. The Offcourtz app helped me discover “focus points” — concrete aspects of my technique that were holding me back. Now I feel empowered and back on a clear development track.",
     rating: 5,
-    avatar: "/middle-aged-man-tennis-player-portrait.jpg",
+    //avatar: "/middle-aged-man-tennis-player-portrait.jpg",
     highlight: "Backhand score: 62 → 84",
   },
   //{
